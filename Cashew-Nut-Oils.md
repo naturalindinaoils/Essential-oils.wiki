@@ -1,0 +1,7 @@
+## Cashew Nut Oil for a Young and Healthy Living 
+
+Since our inception in this domain, we are betrothed in processing, exporting and supplying [100% pure and natural Cashew Nut Oil](http://www.naturalindianoils.com/cashew-nut-oil.html). The cashew nut oil offered by us is extracted by cold pressed method using optimal quality cashew nuts that have outer shell removed. Cashew nut contains large amounts of phosphorus, fats, zinc, iron, calcium and carbohydrates that are accountable for its therapeutic properties such as anti-inflammatory, anti-diarrheal, antioxidant, antifungal and antipyretic.
+
+Owing to its numerous therapeutic properties, [Cashew Nut Oil](http://www.naturalindianoils.com/cashew-nut-oil.html) is perfect to alleviate various diseases and medical complications such as skin moisturization, cure for skin infections, skin complexion improvement, healthy teeth & bones, excellent hair health, healthy heart and many others. Apart from this, Cashew Nut Oil show excellent affinity to blend with different kinds of carrier oils like almond, coconut and vegetable oils. We always strive to deliver pure and unadulterated Cashew Nut Oil in different standard as well as customized packaging options as per the needs of our clients at the most reasonable prices. 
+
+To know more about us, visit our online store at: [Natural Indian Oils](http://www.naturalindianoils.com/)
